@@ -5,7 +5,7 @@
 ## Parâmetros
 
 - **chainName:** Nelex Protocol
-- **chainId:** A DEFINIR — escolher um Chain ID único, não usado por outra rede.
+- **chainId:** 777001 (proposto)
 - **parentChain:** Ethereum (mainnet para produção; Sepolia para teste)
 - **gasToken:** NELEX (`contracts/Nelex.sol`, ERC-20, 7.000.000.000)
 - **framework:** Arbitrum Orbit

@@ -15,7 +15,7 @@ Nelex Protocol é uma Layer 2 sobre Ethereum, com gás barato pago no token pró
 | Base (L1) | Ethereum |
 | Framework da L2 | Arbitrum Orbit |
 | Tipo | Rollup otimista (Orbit chain) |
-| Chain ID | a definir (não usar um ID já existente) |
+| Chain ID | 777001 (proposto) |
 
 ## Componentes
 
